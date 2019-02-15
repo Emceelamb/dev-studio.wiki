@@ -16,8 +16,8 @@ My current vision is to create a website or app that presents the brief history 
 For this project I plan to build a website and present different nodes of data. Such as number of people leaving, where they went, what route they took, average time at a refugee camp, average processing time, locations, intake immigration policies,  number of pirate attacks, for example 349 of 452 (77%) of boats carrying refugees were [attacked by pirates in 1981](https://en.wikipedia.org/wiki/Vietnamese_boat_people "link to wiki page "). I think this information is quite compelling and can give a sense of depth and at the macro scale before diving into micro level with personal stories.
 
 ## Plan
-* February 26 - Research time period and areas to explore 
-* March 19 - Collect data
-* April 3 - Parse data and make relationships
-* April 24 - Built website
+[] February 26 - Research time period and areas to explore 
+[] March 19 - Collect data
+[] April 3 - Parse data and make relationships
+[] April 24 - Built website
 
